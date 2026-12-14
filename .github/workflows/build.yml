@@ -41,9 +41,11 @@ jobs:
 
       - name: Export web
         run: |
-          mkdir -p build/web
-          ./godot --headless --path . --export-release "Web" build/web/index.html
-          ls -la build/web
+          mkdir -p build/web/p-1586a2a1
+          ./godot --headless --path . --export-release "Web" build/web/p-1586a2a1/index.html
+          cp porte.html build/web/index.html
+          cp porte.html build/web/404.html
+          ls -la build/web build/web/p-1586a2a1
 
       - uses: actions/upload-artifact@v4
         with:
